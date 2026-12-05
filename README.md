@@ -1,49 +1,33 @@
-# 📌 Sticky Notes Board — Interactive Digital Corkboard
+# Sticky Notes Board
 
-A lightweight, interactive, and customizable digital sticky notes corkboard built with vanilla HTML, CSS, and JavaScript.
+A digital corkboard for jotting down, pinning, and organizing notes. Built with HTML, CSS, and vanilla JavaScript.
 
-Drag, customize, pin, and organize your thoughts with a smooth corkboard interface!
+## Themes
 
-## ✨ Features
+Use the theme selector to switch between **Corkboard**, **Paper**, **Blueprint**, and **Night**. Corkboard is the default and brings back the original brown texture. The board remembers your selection and keeps each note’s color when you switch themes.
 
-* **🪵 Interactive Corkboard UI:** Realistic cork texture, custom fonts, tilted notes, and realistic shadows.
-* **🖱️ Drag & Drop:** Move notes freely around the board with smooth pointer controls.
-* **📌 Pinning Mechanism:** Lock important notes in place to prevent accidental movement.
-* **🔍 Category Filtering & Search:** Organize notes into Work, School, Personal, Shopping, and Other categories, then search through them instantly.
-* **🧹 Tidy Up Layout:** Automatically arrange all unpinned notes into an aligned grid.
-* **🎨 Color Customization:** Choose custom colors for individual notes, with automatic text contrast adjustment.
-* **📊 Live Board Analytics:** Track note count, character usage, active categories, pinned notes, and completed tasks in real time.
-* **⌨️ Keyboard Shortcuts:** Use built-in shortcuts for a faster workflow.
-* **💾 Local Persistence:** Your board saves automatically using `localStorage`, so your notes persist between sessions in the same browser.
+## Using the board
 
-## ⌨️ Keyboard Shortcuts
+- Create, edit, drag, and pin notes. Pinned notes stay in place when you drag or tidy the board.
+- Assign categories, choose custom note colors, and mark notes complete.
+- Search your notes or filter by category. Use **Tidy** to arrange visible, unpinned notes.
+- Duplicate notes or delete them and use **Undo** if you change your mind.
+- Notes and theme preferences are saved automatically in this browser. They don't sync between browsers or devices.
 
-| Shortcut         | Action                         |
-| ---------------- | ------------------------------ |
-| `N` / `Ctrl + N` | Create a new sticky note       |
-| `/` / `Ctrl + F` | Jump to the search bar         |
-| `Ctrl + S`       | Force-save the board           |
-| `Esc`            | Close the active note or modal |
-| `Shift + Delete` | Delete the currently open note |
+## Keyboard shortcuts
 
-## 🚀 Quick Start
+| Shortcut | Action |
+| --- | --- |
+| `N` or `Ctrl + N` | Create a note |
+| `/` or `Ctrl + F` | Search notes |
+| `Ctrl + S` | Save the board |
+| `Esc` | Close the open note or shortcuts dialog |
+| `Shift + Delete` | Delete the open note |
 
-1. **Clone the repository:**
+## Run locally
 
-   ```bash
-   git clone https://github.com/beekay12/sticky-notes-board.git
-   ```
+Clone the repository and open `index.html` in a modern browser. No install or build is required.
 
-2. **Open the project:** Open `index.html` directly in any modern web browser.
-
-No dependencies, installations, or build steps required!
-
-## 🛠️ Tech Stack
-
-* **HTML5 & CSS3** — Custom CSS variables, glassmorphism, and animations.
-* **Vanilla JavaScript** — DOM manipulation, the Pointer Events API, and `localStorage`.
-* **Google Fonts** — *Caveat* and *Hanken Grotesk*.
-
-## 🔗 Repository
-
-[GitHub — Sticky Notes Board](https://github.com/beekay12/Sticky-Notes)
+```sh
+git clone https://github.com/beekay12/Sticky-Notes.git
+```
